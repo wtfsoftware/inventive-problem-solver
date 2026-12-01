@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+plugins/inventive-trigger/OFF
+plugins/inventive-trigger/trigger_dict.json
